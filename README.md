@@ -17,6 +17,11 @@
 | **Offline Single-File HTML Archive** | — | Yes |
 | **Code & Links Study Digest** | — | Yes |
 
+## Install
+
+- **Firefox**: **[Install Free on Firefox Add-ons](https://addons.mozilla.org/addon/clipvault-web-to-markdown-pdf/)**
+- **Chrome / Edge / Brave / Arc**: Download `clipvault-v1.0.0.zip` from [GitHub Releases](https://github.com/nanemones/clipvault/releases).
+
 ## Upgrade to Pro
 
 👉 **[Get ClipVault Pro ($9.99 one-time) on Gumroad](https://nicolastic1642.gumroad.com/l/clipvault-pro)**
